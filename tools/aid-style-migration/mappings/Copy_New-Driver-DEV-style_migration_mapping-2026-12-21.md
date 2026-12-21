@@ -1,7 +1,7 @@
 # Маппинг стилей Copy_New-Driver-DEV → Driver
 
 - **Статус:** черновик, 2026-12-21. В Figma по нему ничего не менялось.
-- **Макеты:** Copy_New-Driver-DEV, `XddnBR2XdC4l5HX7pPzTxF`.
+- **Макеты:** [Copy_New-Driver-DEV](https://www.figma.com/design/XddnBR2XdC4l5HX7pPzTxF/), ключ файла `XddnBR2XdC4l5HX7pPzTxF`. Если появится файл с таким же именем, сверять по ключу.
 - **Библиотека-цель:** «🚕 AID Driver Tokens & Styles», `ouP1hUC4YjVRpfgdvzy3FA`.
 - **Страницы:** Order `6173:15163`, Order History `6781:35511`, Registration / Part 1 `6947:74297`, Registration / Part 2 `8895:92229`.
 
